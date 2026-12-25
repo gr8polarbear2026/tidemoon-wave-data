@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "NOAA NCEP GFS-Wave NOMADS",
-  "generated_at_utc": "2026-12-25T02:39:46.579027Z",
-  "model_cycle_utc": "2026-12-24T18:00:00Z",
+  "generated_at_utc": "2026-12-25T11:40:29.905716Z",
+  "model_cycle_utc": "2026-12-25T06:00:00Z",
   "location_id": "portsaintjoe",
   "location_label": "Port St Joe / St Joseph Bay offshore test",
   "requested_coordinates": {
@@ -13,7 +13,7 @@
   "forecast": [
     {
       "forecast_hour": 3,
-      "valid_utc": "2026-12-24T21:00:00Z",
+      "valid_utc": "2026-12-25T09:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
         "lon": -85.0,
@@ -21,51 +21,69 @@
       },
       "fields": {
         "ws": {
-          "value": 6.92,
+          "value": 13.29,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 343.29,
+          "value": 339.59,
           "units": "Degree true"
         },
         "swh": {
-          "value": 1.23,
+          "value": 1.35,
           "units": "m"
         },
         "perpw": {
-          "value": 6.89,
+          "value": 6.19,
           "units": "s"
         },
         "dirpw": {
-          "value": 225.01,
+          "value": 257.18,
           "units": "Degree true"
         },
-        "shww": null,
-        "shts_partition_1": {
-          "value": 1.23,
+        "shww": {
+          "value": 1.0,
           "units": "m"
         },
-        "shts_partition_2": null,
+        "shts_partition_1": {
+          "value": 0.86,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.27,
+          "units": "m"
+        },
         "shts_partition_3": null,
-        "mpww": null,
-        "mpts_partition_1": {
-          "value": 6.89,
+        "mpww": {
+          "value": 4.02,
           "units": "s"
         },
-        "mpts_partition_2": null,
+        "mpts_partition_1": {
+          "value": 6.27,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 6.45,
+          "units": "s"
+        },
         "mpts_partition_3": null,
-        "wvdir": null,
-        "swdir_partition_1": {
-          "value": 253.07,
+        "wvdir": {
+          "value": 329.33,
           "units": "Degree true"
         },
-        "swdir_partition_2": null,
+        "swdir_partition_1": {
+          "value": 256.89,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 181.9,
+          "units": "Degree true"
+        },
         "swdir_partition_3": null
       }
     },
     {
       "forecast_hour": 4,
-      "valid_utc": "2026-12-24T22:00:00Z",
+      "valid_utc": "2026-12-25T10:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
         "lon": -85.0,
@@ -73,51 +91,69 @@
       },
       "fields": {
         "ws": {
-          "value": 5.84,
+          "value": 11.97,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 323.1,
+          "value": 337.37,
           "units": "Degree true"
         },
         "swh": {
-          "value": 1.1,
+          "value": 1.37,
           "units": "m"
         },
         "perpw": {
-          "value": 6.86,
+          "value": 6.33,
           "units": "s"
         },
         "dirpw": {
-          "value": 224.45,
+          "value": 249.7,
           "units": "Degree true"
         },
-        "shww": null,
-        "shts_partition_1": {
-          "value": 1.1,
+        "shww": {
+          "value": 1.0,
           "units": "m"
         },
-        "shts_partition_2": null,
+        "shts_partition_1": {
+          "value": 0.91,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.24,
+          "units": "m"
+        },
         "shts_partition_3": null,
-        "mpww": null,
-        "mpts_partition_1": {
-          "value": 6.86,
+        "mpww": {
+          "value": 4.17,
           "units": "s"
         },
-        "mpts_partition_2": null,
+        "mpts_partition_1": {
+          "value": 6.39,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 6.75,
+          "units": "s"
+        },
         "mpts_partition_3": null,
-        "wvdir": null,
-        "swdir_partition_1": {
-          "value": 246.21,
+        "wvdir": {
+          "value": 330.41,
           "units": "Degree true"
         },
-        "swdir_partition_2": null,
+        "swdir_partition_1": {
+          "value": 256.38,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 179.15,
+          "units": "Degree true"
+        },
         "swdir_partition_3": null
       }
     },
     {
       "forecast_hour": 5,
-      "valid_utc": "2026-12-24T23:00:00Z",
+      "valid_utc": "2026-12-25T11:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
         "lon": -85.0,
@@ -125,51 +161,69 @@
       },
       "fields": {
         "ws": {
-          "value": 8.26,
+          "value": 10.52,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 332.78,
+          "value": 340.44,
           "units": "Degree true"
         },
         "swh": {
-          "value": 1.08,
+          "value": 1.28,
           "units": "m"
         },
         "perpw": {
-          "value": 6.84,
+          "value": 6.51,
           "units": "s"
         },
         "dirpw": {
-          "value": 223.06,
+          "value": 249.52,
           "units": "Degree true"
         },
         "shww": {
-          "value": 1.08,
+          "value": 0.87,
           "units": "m"
         },
-        "shts_partition_1": null,
-        "shts_partition_2": null,
+        "shts_partition_1": {
+          "value": 0.91,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.22,
+          "units": "m"
+        },
         "shts_partition_3": null,
         "mpww": {
-          "value": 6.84,
+          "value": 4.03,
           "units": "s"
         },
-        "mpts_partition_1": null,
-        "mpts_partition_2": null,
+        "mpts_partition_1": {
+          "value": 6.54,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 6.33,
+          "units": "s"
+        },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 255.47,
+          "value": 337.27,
           "units": "Degree true"
         },
-        "swdir_partition_1": null,
-        "swdir_partition_2": null,
+        "swdir_partition_1": {
+          "value": 256.96,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 178.32,
+          "units": "Degree true"
+        },
         "swdir_partition_3": null
       }
     },
     {
       "forecast_hour": 6,
-      "valid_utc": "2026-12-25T00:00:00Z",
+      "valid_utc": "2026-12-25T12:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
         "lon": -85.0,
@@ -177,60 +231,69 @@
       },
       "fields": {
         "ws": {
-          "value": 8.22,
+          "value": 8.95,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 329.19,
+          "value": 342.89,
           "units": "Degree true"
         },
         "swh": {
-          "value": 1.05,
+          "value": 1.17,
           "units": "m"
         },
         "perpw": {
-          "value": 6.81,
+          "value": 6.62,
           "units": "s"
         },
         "dirpw": {
-          "value": 221.82,
+          "value": 249.1,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.57,
+          "value": 0.75,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.88,
+          "value": 0.87,
           "units": "m"
         },
-        "shts_partition_2": null,
+        "shts_partition_2": {
+          "value": 0.23,
+          "units": "m"
+        },
         "shts_partition_3": null,
         "mpww": {
-          "value": 3.42,
+          "value": 3.96,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 6.81,
+          "value": 6.59,
           "units": "s"
         },
-        "mpts_partition_2": null,
+        "mpts_partition_2": {
+          "value": 6.78,
+          "units": "s"
+        },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 330.73,
+          "value": 341.38,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 236.27,
+          "value": 256.51,
           "units": "Degree true"
         },
-        "swdir_partition_2": null,
+        "swdir_partition_2": {
+          "value": 182.84,
+          "units": "Degree true"
+        },
         "swdir_partition_3": null
       }
     },
     {
       "forecast_hour": 7,
-      "valid_utc": "2026-12-25T01:00:00Z",
+      "valid_utc": "2026-12-25T13:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
         "lon": -85.0,
@@ -238,51 +301,69 @@
       },
       "fields": {
         "ws": {
-          "value": 7.23,
+          "value": 8.63,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 334.3,
+          "value": 350.28,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.99,
+          "value": 1.1,
           "units": "m"
         },
         "perpw": {
-          "value": 6.77,
+          "value": 6.68,
           "units": "s"
         },
         "dirpw": {
-          "value": 221.17,
+          "value": 243.51,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.99,
+          "value": 0.66,
           "units": "m"
         },
-        "shts_partition_1": null,
-        "shts_partition_2": null,
+        "shts_partition_1": {
+          "value": 0.86,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.2,
+          "units": "m"
+        },
         "shts_partition_3": null,
         "mpww": {
-          "value": 6.77,
+          "value": 3.75,
           "units": "s"
         },
-        "mpts_partition_1": null,
-        "mpts_partition_2": null,
+        "mpts_partition_1": {
+          "value": 6.67,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 6.81,
+          "units": "s"
+        },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 262.15,
+          "value": 348.41,
           "units": "Degree true"
         },
-        "swdir_partition_1": null,
-        "swdir_partition_2": null,
+        "swdir_partition_1": {
+          "value": 256.79,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 179.05,
+          "units": "Degree true"
+        },
         "swdir_partition_3": null
       }
     },
     {
       "forecast_hour": 8,
-      "valid_utc": "2026-12-25T02:00:00Z",
+      "valid_utc": "2026-12-25T14:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
         "lon": -85.0,
@@ -290,11 +371,81 @@
       },
       "fields": {
         "ws": {
-          "value": 8.17,
+          "value": 7.95,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 333.7,
+          "value": 355.55,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 1.04,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 6.71,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 243.56,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.6,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.83,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.19,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 3.6,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 6.7,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 6.8,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 354.15,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 256.82,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 179.17,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 9,
+      "valid_utc": "2026-12-25T15:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 6.52,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 357.0,
           "units": "Degree true"
         },
         "swh": {
@@ -306,761 +457,11 @@
           "units": "s"
         },
         "dirpw": {
-          "value": 220.62,
+          "value": 243.41,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.78,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.58,
-          "units": "m"
-        },
-        "shts_partition_2": null,
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 5.94,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.97,
-          "units": "s"
-        },
-        "mpts_partition_2": null,
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 299.47,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 209.28,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": null,
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 9,
-      "valid_utc": "2026-12-25T03:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 8.49,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 330.65,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.99,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.68,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 222.34,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.82,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.56,
-          "units": "m"
-        },
-        "shts_partition_2": null,
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 5.54,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.97,
-          "units": "s"
-        },
-        "mpts_partition_2": null,
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 301.55,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 210.8,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": null,
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 10,
-      "valid_utc": "2026-12-25T04:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 9.47,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 329.8,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 1.05,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.61,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 233.25,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.66,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.82,
-          "units": "m"
-        },
-        "shts_partition_2": null,
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 3.53,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.61,
-          "units": "s"
-        },
-        "mpts_partition_2": null,
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 328.84,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 247.56,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": null,
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 11,
-      "valid_utc": "2026-12-25T05:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 10.28,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 327.67,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 1.14,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.57,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 237.98,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 1.14,
-          "units": "m"
-        },
-        "shts_partition_1": null,
-        "shts_partition_2": null,
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 6.57,
-          "units": "s"
-        },
-        "mpts_partition_1": null,
-        "mpts_partition_2": null,
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 283.32,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": null,
-        "swdir_partition_2": null,
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 12,
-      "valid_utc": "2026-12-25T06:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 9.92,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 326.59,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 1.17,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.53,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 241.24,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 1.17,
-          "units": "m"
-        },
-        "shts_partition_1": null,
-        "shts_partition_2": null,
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 6.53,
-          "units": "s"
-        },
-        "mpts_partition_1": null,
-        "mpts_partition_2": null,
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 282.4,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": null,
-        "swdir_partition_2": null,
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 13,
-      "valid_utc": "2026-12-25T07:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 10.79,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 329.54,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 1.22,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.5,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 243.88,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 1.19,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.29,
-          "units": "m"
-        },
-        "shts_partition_2": null,
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 6.5,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.6,
-          "units": "s"
-        },
-        "mpts_partition_2": null,
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 287.91,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 180.68,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": null,
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 14,
-      "valid_utc": "2026-12-25T08:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 11.07,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 331.03,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 1.29,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.4,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 247.3,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 1.26,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.27,
-          "units": "m"
-        },
-        "shts_partition_2": null,
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 6.34,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.45,
-          "units": "s"
-        },
-        "mpts_partition_2": null,
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 289.26,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 181.43,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": null,
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 15,
-      "valid_utc": "2026-12-25T09:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 10.27,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 333.69,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 1.28,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.46,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 249.69,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 1.26,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.26,
-          "units": "m"
-        },
-        "shts_partition_2": null,
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 6.46,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.47,
-          "units": "s"
-        },
-        "mpts_partition_2": null,
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 287.69,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 182.17,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": null,
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 16,
-      "valid_utc": "2026-12-25T10:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 9.12,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 336.2,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 1.21,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.59,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 249.84,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.73,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.93,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.25,
-          "units": "m"
-        },
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 3.9,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.62,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 6.53,
-          "units": "s"
-        },
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 332.91,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 258.22,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 181.83,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 17,
-      "valid_utc": "2026-12-25T11:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 8.65,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 339.26,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 1.14,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.66,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 249.42,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.67,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.89,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.24,
-          "units": "m"
-        },
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 3.77,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.64,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 6.76,
-          "units": "s"
-        },
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 336.89,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 257.77,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 184.18,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 18,
-      "valid_utc": "2026-12-25T12:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 8.41,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 341.71,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 1.08,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.68,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 243.8,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.61,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.86,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.23,
-          "units": "m"
-        },
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 3.53,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.66,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 6.76,
-          "units": "s"
-        },
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 339.87,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 257.71,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 182.89,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 19,
-      "valid_utc": "2026-12-25T13:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 7.76,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 348.41,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 1.03,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.69,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 244.22,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.57,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.83,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.2,
-          "units": "m"
-        },
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 3.51,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.67,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 6.75,
-          "units": "s"
-        },
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 345.21,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 257.42,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 180.47,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 20,
-      "valid_utc": "2026-12-25T14:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 7.21,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 356.12,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.98,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.69,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 244.45,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.51,
+          "value": 0.5,
           "units": "m"
         },
         "shts_partition_1": {
@@ -1068,110 +469,40 @@
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.19,
+          "value": 0.18,
           "units": "m"
         },
         "shts_partition_3": null,
         "mpww": {
-          "value": 3.37,
+          "value": 3.48,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 6.71,
+          "value": 6.73,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.54,
+          "value": 6.72,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 351.92,
+          "value": 358.94,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 257.82,
+          "value": 256.41,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 179.17,
+          "value": 178.67,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 21,
-      "valid_utc": "2026-12-25T15:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 6.43,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 0.49,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.92,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.67,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 244.25,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.45,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.78,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.19,
-          "units": "m"
-        },
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 3.29,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.66,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 6.71,
-          "units": "s"
-        },
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 357.75,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 257.89,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 181.71,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 22,
+      "forecast_hour": 10,
       "valid_utc": "2026-12-25T16:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -1180,31 +511,31 @@
       },
       "fields": {
         "ws": {
-          "value": 6.22,
+          "value": 6.08,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 1.65,
+          "value": 358.4,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.87,
+          "value": 0.9,
           "units": "m"
         },
         "perpw": {
-          "value": 6.63,
+          "value": 6.72,
           "units": "s"
         },
         "dirpw": {
-          "value": 248.79,
+          "value": 243.1,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.41,
+          "value": 0.43,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.75,
+          "value": 0.78,
           "units": "m"
         },
         "shts_partition_2": {
@@ -1213,35 +544,35 @@
         },
         "shts_partition_3": null,
         "mpww": {
-          "value": 3.18,
+          "value": 3.39,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 6.66,
+          "value": 6.74,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.47,
+          "value": 6.52,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 2.16,
+          "value": 2.9,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 257.48,
+          "value": 256.24,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 179.92,
+          "value": 180.13,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 23,
+      "forecast_hour": 11,
       "valid_utc": "2026-12-25T17:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -1250,68 +581,68 @@
       },
       "fields": {
         "ws": {
-          "value": 5.69,
+          "value": 5.42,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 4.24,
+          "value": 357.85,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.82,
+          "value": 0.85,
           "units": "m"
         },
         "perpw": {
-          "value": 6.58,
+          "value": 6.68,
           "units": "s"
         },
         "dirpw": {
-          "value": 248.09,
+          "value": 242.66,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.38,
+          "value": 0.37,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.71,
+          "value": 0.74,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.18,
+          "value": 0.17,
           "units": "m"
         },
         "shts_partition_3": null,
         "mpww": {
-          "value": 3.03,
+          "value": 3.24,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 6.57,
+          "value": 6.68,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.61,
+          "value": 6.64,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 6.43,
+          "value": 7.0,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 257.34,
+          "value": 255.93,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 181.17,
+          "value": 179.14,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 24,
+      "forecast_hour": 12,
       "valid_utc": "2026-12-25T18:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -1320,27 +651,97 @@
       },
       "fields": {
         "ws": {
-          "value": 4.32,
+          "value": 4.46,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 8.75,
+          "value": 0.85,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.76,
+          "value": 0.79,
           "units": "m"
         },
         "perpw": {
-          "value": 6.51,
+          "value": 6.6,
           "units": "s"
         },
         "dirpw": {
-          "value": 247.28,
+          "value": 246.86,
           "units": "Degree true"
         },
         "shww": {
           "value": 0.31,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.71,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.16,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 3.13,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 6.61,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 6.5,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 13.23,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 256.05,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 178.9,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 13,
+      "valid_utc": "2026-12-25T19:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 3.13,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 4.1,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.74,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 6.52,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 246.12,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.24,
           "units": "m"
         },
         "shts_partition_1": {
@@ -1353,105 +754,35 @@
         },
         "shts_partition_3": null,
         "mpww": {
-          "value": 3.0,
+          "value": 3.24,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 6.53,
+          "value": 6.54,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.45,
+          "value": 6.46,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 13.06,
+          "value": 24.33,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 257.28,
+          "value": 256.28,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 178.83,
+          "value": 178.64,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 25,
-      "valid_utc": "2026-12-25T19:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 2.2,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 4.76,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.71,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 6.44,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 246.25,
-          "units": "Degree true"
-        },
-        "shww": null,
-        "shts_partition_1": {
-          "value": 0.64,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.24,
-          "units": "m"
-        },
-        "shts_partition_3": {
-          "value": 0.16,
-          "units": "m"
-        },
-        "mpww": null,
-        "mpts_partition_1": {
-          "value": 6.44,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 3.05,
-          "units": "s"
-        },
-        "mpts_partition_3": {
-          "value": 6.44,
-          "units": "s"
-        },
-        "wvdir": null,
-        "swdir_partition_1": {
-          "value": 257.87,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 23.54,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": {
-          "value": 180.66,
-          "units": "Degree true"
-        }
-      }
-    },
-    {
-      "forecast_hour": 26,
+      "forecast_hour": 14,
       "valid_utc": "2026-12-25T20:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -1460,28 +791,28 @@
       },
       "fields": {
         "ws": {
-          "value": 1.95,
+          "value": 2.47,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 348.53,
+          "value": 15.63,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.66,
+          "value": 0.69,
           "units": "m"
         },
         "perpw": {
-          "value": 6.33,
+          "value": 6.44,
           "units": "s"
         },
         "dirpw": {
-          "value": 244.98,
+          "value": 245.14,
           "units": "Degree true"
         },
         "shww": null,
         "shts_partition_1": {
-          "value": 0.61,
+          "value": 0.64,
           "units": "m"
         },
         "shts_partition_2": {
@@ -1494,34 +825,34 @@
         },
         "mpww": null,
         "mpts_partition_1": {
-          "value": 6.3,
+          "value": 6.42,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 3.1,
+          "value": 3.28,
           "units": "s"
         },
         "mpts_partition_3": {
-          "value": 6.45,
+          "value": 6.52,
           "units": "s"
         },
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 257.69,
+          "value": 256.36,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 33.34,
+          "value": 34.81,
           "units": "Degree true"
         },
         "swdir_partition_3": {
-          "value": 178.95,
+          "value": 179.01,
           "units": "Degree true"
         }
       }
     },
     {
-      "forecast_hour": 27,
+      "forecast_hour": 15,
       "valid_utc": "2026-12-25T21:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -1530,28 +861,28 @@
       },
       "fields": {
         "ws": {
-          "value": 1.96,
+          "value": 2.36,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 6.29,
+          "value": 17.08,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.62,
+          "value": 0.65,
           "units": "m"
         },
         "perpw": {
-          "value": 6.21,
+          "value": 6.34,
           "units": "s"
         },
         "dirpw": {
-          "value": 248.72,
+          "value": 243.92,
           "units": "Degree true"
         },
         "shww": null,
         "shts_partition_1": {
-          "value": 0.57,
+          "value": 0.61,
           "units": "m"
         },
         "shts_partition_2": {
@@ -1564,34 +895,34 @@
         },
         "mpww": null,
         "mpts_partition_1": {
-          "value": 6.22,
+          "value": 6.33,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 3.12,
+          "value": 3.29,
           "units": "s"
         },
         "mpts_partition_3": {
-          "value": 6.17,
+          "value": 6.39,
           "units": "s"
         },
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 257.74,
+          "value": 256.38,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 40.61,
+          "value": 42.57,
           "units": "Degree true"
         },
         "swdir_partition_3": {
-          "value": 181.37,
+          "value": 180.92,
           "units": "Degree true"
         }
       }
     },
     {
-      "forecast_hour": 28,
+      "forecast_hour": 16,
       "valid_utc": "2026-12-25T22:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -1600,31 +931,31 @@
       },
       "fields": {
         "ws": {
-          "value": 3.22,
+          "value": 5.07,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 17.65,
+          "value": 9.85,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.58,
+          "value": 0.62,
           "units": "m"
         },
         "perpw": {
-          "value": 6.11,
+          "value": 6.22,
           "units": "s"
         },
         "dirpw": {
-          "value": 247.14,
+          "value": 248.1,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.15,
+          "value": 0.19,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.54,
+          "value": 0.57,
           "units": "m"
         },
         "shts_partition_2": {
@@ -1633,35 +964,35 @@
         },
         "shts_partition_3": null,
         "mpww": {
-          "value": 3.18,
+          "value": 3.28,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 6.08,
+          "value": 6.2,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.23,
+          "value": 6.37,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 44.07,
+          "value": 31.8,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 257.33,
+          "value": 255.53,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 180.54,
+          "value": 177.9,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 29,
+      "forecast_hour": 17,
       "valid_utc": "2026-12-25T23:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -1670,68 +1001,68 @@
       },
       "fields": {
         "ws": {
-          "value": 4.83,
+          "value": 6.79,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 17.41,
+          "value": 12.83,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.55,
+          "value": 0.63,
           "units": "m"
         },
         "perpw": {
-          "value": 6.02,
+          "value": 6.13,
           "units": "s"
         },
         "dirpw": {
-          "value": 245.25,
+          "value": 246.65,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.18,
+          "value": 0.3,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.5,
+          "value": 0.53,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.14,
+          "value": 0.13,
           "units": "m"
         },
         "shts_partition_3": null,
         "mpww": {
-          "value": 3.2,
+          "value": 2.19,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 5.98,
+          "value": 6.08,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.17,
+          "value": 6.37,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 34.59,
+          "value": 21.52,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 256.8,
+          "value": 255.12,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 180.45,
+          "value": 178.65,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 30,
+      "forecast_hour": 18,
       "valid_utc": "2026-12-26T00:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -1740,31 +1071,31 @@
       },
       "fields": {
         "ws": {
-          "value": 6.74,
+          "value": 6.95,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 15.87,
+          "value": 16.95,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.56,
+          "value": 0.64,
           "units": "m"
         },
         "perpw": {
-          "value": 5.94,
+          "value": 6.08,
           "units": "s"
         },
         "dirpw": {
-          "value": 243.12,
+          "value": 244.81,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.28,
+          "value": 0.38,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.47,
+          "value": 0.5,
           "units": "m"
         },
         "shts_partition_2": {
@@ -1773,35 +1104,35 @@
         },
         "shts_partition_3": null,
         "mpww": {
-          "value": 2.14,
+          "value": 2.6,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 5.83,
+          "value": 6.01,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.12,
+          "value": 6.33,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 25.34,
+          "value": 23.97,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 256.31,
+          "value": 254.83,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 180.4,
+          "value": 178.51,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 31,
+      "forecast_hour": 19,
       "valid_utc": "2026-12-26T01:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -1810,77 +1141,68 @@
       },
       "fields": {
         "ws": {
-          "value": 6.54,
+          "value": 6.71,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 24.7,
+          "value": 28.23,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.58,
+          "value": 0.64,
           "units": "m"
         },
         "perpw": {
-          "value": 5.82,
+          "value": 6.02,
           "units": "s"
         },
         "dirpw": {
-          "value": 249.52,
+          "value": 242.63,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.36,
+          "value": 0.42,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.39,
+          "value": 0.47,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.21,
+          "value": 0.12,
           "units": "m"
         },
-        "shts_partition_3": {
-          "value": 0.13,
-          "units": "m"
-        },
+        "shts_partition_3": null,
         "mpww": {
-          "value": 2.55,
+          "value": 2.87,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 5.67,
+          "value": 5.91,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 7.08,
+          "value": 6.29,
           "units": "s"
         },
-        "mpts_partition_3": {
-          "value": 6.24,
-          "units": "s"
-        },
+        "mpts_partition_3": null,
         "wvdir": {
-          "value": 28.79,
+          "value": 30.75,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 262.4,
+          "value": 254.88,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 236.64,
+          "value": 178.87,
           "units": "Degree true"
         },
-        "swdir_partition_3": {
-          "value": 181.74,
-          "units": "Degree true"
-        }
+        "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 32,
+      "forecast_hour": 20,
       "valid_utc": "2026-12-26T02:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -1889,110 +1211,31 @@
       },
       "fields": {
         "ws": {
-          "value": 6.31,
+          "value": 6.17,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 31.52,
+          "value": 41.36,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.58,
+          "value": 0.62,
           "units": "m"
         },
         "perpw": {
-          "value": 5.73,
+          "value": 5.96,
           "units": "s"
         },
         "dirpw": {
-          "value": 247.26,
+          "value": 240.21,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.39,
+          "value": 0.43,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.35,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.2,
-          "units": "m"
-        },
-        "shts_partition_3": {
-          "value": 0.12,
-          "units": "m"
-        },
-        "mpww": {
-          "value": 2.81,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 5.52,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 7.05,
-          "units": "s"
-        },
-        "mpts_partition_3": {
-          "value": 6.18,
-          "units": "s"
-        },
-        "wvdir": {
-          "value": 34.5,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 262.51,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 235.96,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": {
-          "value": 181.85,
-          "units": "Degree true"
-        }
-      }
-    },
-    {
-      "forecast_hour": 33,
-      "valid_utc": "2026-12-26T03:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 5.73,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 46.16,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.55,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 5.67,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 244.59,
-          "units": "Degree true"
-        },
-        "shww": {
           "value": 0.38,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.32,
           "units": "m"
         },
         "shts_partition_2": {
@@ -2004,41 +1247,120 @@
           "units": "m"
         },
         "mpww": {
-          "value": 2.95,
+          "value": 3.05,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 5.33,
+          "value": 5.8,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.87,
+          "value": 7.08,
           "units": "s"
         },
         "mpts_partition_3": {
-          "value": 6.0,
+          "value": 6.12,
           "units": "s"
         },
         "wvdir": {
-          "value": 42.41,
+          "value": 38.89,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 263.02,
+          "value": 260.88,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 239.17,
+          "value": 236.23,
           "units": "Degree true"
         },
         "swdir_partition_3": {
-          "value": 181.67,
+          "value": 181.3,
           "units": "Degree true"
         }
       }
     },
     {
-      "forecast_hour": 34,
+      "forecast_hour": 21,
+      "valid_utc": "2026-12-26T03:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 5.97,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 46.33,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.6,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 5.93,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 237.52,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.43,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.36,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.19,
+          "units": "m"
+        },
+        "shts_partition_3": {
+          "value": 0.12,
+          "units": "m"
+        },
+        "mpww": {
+          "value": 3.14,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 5.68,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 7.08,
+          "units": "s"
+        },
+        "mpts_partition_3": {
+          "value": 6.09,
+          "units": "s"
+        },
+        "wvdir": {
+          "value": 45.81,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 260.78,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 235.35,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": {
+          "value": 181.55,
+          "units": "Degree true"
+        }
+      }
+    },
+    {
+      "forecast_hour": 22,
       "valid_utc": "2026-12-26T04:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -2047,77 +1369,68 @@
       },
       "fields": {
         "ws": {
-          "value": 5.62,
+          "value": 5.67,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 53.23,
+          "value": 54.29,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.53,
+          "value": 0.57,
           "units": "m"
         },
         "perpw": {
-          "value": 5.63,
+          "value": 6.03,
           "units": "s"
         },
         "dirpw": {
-          "value": 241.66,
+          "value": 234.8,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.38,
+          "value": 0.41,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.3,
+          "value": 0.38,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.19,
-          "units": "m"
-        },
-        "shts_partition_3": {
           "value": 0.11,
           "units": "m"
         },
+        "shts_partition_3": null,
         "mpww": {
-          "value": 3.02,
+          "value": 3.21,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 5.22,
+          "value": 5.52,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.85,
+          "value": 6.11,
           "units": "s"
         },
-        "mpts_partition_3": {
-          "value": 5.97,
-          "units": "s"
-        },
+        "mpts_partition_3": null,
         "wvdir": {
-          "value": 49.2,
+          "value": 51.61,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 262.46,
+          "value": 254.47,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 237.96,
+          "value": 179.77,
           "units": "Degree true"
         },
-        "swdir_partition_3": {
-          "value": 181.87,
-          "units": "Degree true"
-        }
+        "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 35,
+      "forecast_hour": 23,
       "valid_utc": "2026-12-26T05:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -2126,27 +1439,27 @@
       },
       "fields": {
         "ws": {
-          "value": 5.86,
+          "value": 6.03,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 59.53,
+          "value": 53.08,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.52,
+          "value": 0.56,
           "units": "m"
         },
         "perpw": {
-          "value": 3.1,
+          "value": 6.51,
           "units": "s"
         },
         "dirpw": {
-          "value": 47.11,
+          "value": 231.93,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.39,
+          "value": 0.42,
           "units": "m"
         },
         "shts_partition_1": {
@@ -2154,7 +1467,7 @@
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.18,
+          "value": 0.21,
           "units": "m"
         },
         "shts_partition_3": {
@@ -2162,11 +1475,11 @@
           "units": "m"
         },
         "mpww": {
-          "value": 3.04,
+          "value": 3.21,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 5.06,
+          "value": 5.14,
           "units": "s"
         },
         "mpts_partition_2": {
@@ -2174,29 +1487,29 @@
           "units": "s"
         },
         "mpts_partition_3": {
-          "value": 5.99,
+          "value": 6.03,
           "units": "s"
         },
         "wvdir": {
-          "value": 55.43,
+          "value": 55.41,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 262.44,
+          "value": 262.89,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 238.9,
+          "value": 240.23,
           "units": "Degree true"
         },
         "swdir_partition_3": {
-          "value": 181.93,
+          "value": 181.9,
           "units": "Degree true"
         }
       }
     },
     {
-      "forecast_hour": 36,
+      "forecast_hour": 24,
       "valid_utc": "2026-12-26T06:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -2205,31 +1518,189 @@
       },
       "fields": {
         "ws": {
-          "value": 5.75,
+          "value": 5.76,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 61.95,
+          "value": 62.78,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.51,
+          "value": 0.54,
           "units": "m"
         },
         "perpw": {
-          "value": 3.14,
+          "value": 3.29,
           "units": "s"
         },
         "dirpw": {
-          "value": 51.81,
+          "value": 51.09,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.39,
+          "value": 0.42,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.25,
+          "value": 0.26,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.2,
+          "units": "m"
+        },
+        "shts_partition_3": {
+          "value": 0.11,
+          "units": "m"
+        },
+        "mpww": {
+          "value": 3.22,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 5.07,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 6.77,
+          "units": "s"
+        },
+        "mpts_partition_3": {
+          "value": 6.0,
+          "units": "s"
+        },
+        "wvdir": {
+          "value": 59.83,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 262.07,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 240.08,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": {
+          "value": 182.02,
+          "units": "Degree true"
+        }
+      }
+    },
+    {
+      "forecast_hour": 25,
+      "valid_utc": "2026-12-26T07:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 5.83,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 74.81,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.53,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 3.31,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 56.24,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.42,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.24,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.19,
+          "units": "m"
+        },
+        "shts_partition_3": {
+          "value": 0.1,
+          "units": "m"
+        },
+        "mpww": {
+          "value": 3.24,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 4.96,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 6.75,
+          "units": "s"
+        },
+        "mpts_partition_3": {
+          "value": 5.97,
+          "units": "s"
+        },
+        "wvdir": {
+          "value": 65.9,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 261.43,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 239.94,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": {
+          "value": 181.5,
+          "units": "Degree true"
+        }
+      }
+    },
+    {
+      "forecast_hour": 26,
+      "valid_utc": "2026-12-26T08:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 6.56,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 79.53,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.55,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 3.27,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 64.01,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.47,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.22,
           "units": "m"
         },
         "shts_partition_2": {
@@ -2241,199 +1712,41 @@
           "units": "m"
         },
         "mpww": {
-          "value": 3.08,
+          "value": 3.23,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 4.93,
+          "value": 4.84,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.76,
+          "value": 6.74,
           "units": "s"
         },
         "mpts_partition_3": {
-          "value": 5.85,
+          "value": 6.01,
           "units": "s"
         },
         "wvdir": {
-          "value": 59.9,
+          "value": 72.15,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 262.31,
+          "value": 260.21,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 239.91,
+          "value": 240.14,
           "units": "Degree true"
         },
         "swdir_partition_3": {
-          "value": 182.15,
+          "value": 180.8,
           "units": "Degree true"
         }
       }
     },
     {
-      "forecast_hour": 37,
-      "valid_utc": "2026-12-26T07:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 6.3,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 68.84,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.52,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 3.15,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 58.41,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.43,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.23,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.17,
-          "units": "m"
-        },
-        "shts_partition_3": {
-          "value": 0.09,
-          "units": "m"
-        },
-        "mpww": {
-          "value": 3.11,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 4.82,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 6.73,
-          "units": "s"
-        },
-        "mpts_partition_3": {
-          "value": 5.8,
-          "units": "s"
-        },
-        "wvdir": {
-          "value": 65.12,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 261.69,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 239.31,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": {
-          "value": 182.34,
-          "units": "Degree true"
-        }
-      }
-    },
-    {
-      "forecast_hour": 38,
-      "valid_utc": "2026-12-26T08:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 6.57,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 79.59,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.55,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 3.24,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 65.37,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.48,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.21,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.16,
-          "units": "m"
-        },
-        "shts_partition_3": {
-          "value": 0.09,
-          "units": "m"
-        },
-        "mpww": {
-          "value": 3.22,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 4.7,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 6.73,
-          "units": "s"
-        },
-        "mpts_partition_3": {
-          "value": 5.88,
-          "units": "s"
-        },
-        "wvdir": {
-          "value": 71.49,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 260.8,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 240.17,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": {
-          "value": 181.56,
-          "units": "Degree true"
-        }
-      }
-    },
-    {
-      "forecast_hour": 39,
+      "forecast_hour": 27,
       "valid_utc": "2026-12-26T09:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -2442,11 +1755,11 @@
       },
       "fields": {
         "ws": {
-          "value": 7.02,
+          "value": 6.78,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 85.05,
+          "value": 83.03,
           "units": "Degree true"
         },
         "swh": {
@@ -2454,19 +1767,177 @@
           "units": "m"
         },
         "perpw": {
-          "value": 3.37,
+          "value": 3.35,
           "units": "s"
         },
         "dirpw": {
-          "value": 72.23,
+          "value": 71.31,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.53,
+          "value": 0.52,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.19,
+          "value": 0.2,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.17,
+          "units": "m"
+        },
+        "shts_partition_3": {
+          "value": 0.09,
+          "units": "m"
+        },
+        "mpww": {
+          "value": 3.32,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 4.71,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 6.75,
+          "units": "s"
+        },
+        "mpts_partition_3": {
+          "value": 6.03,
+          "units": "s"
+        },
+        "wvdir": {
+          "value": 77.09,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 259.99,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 239.72,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": {
+          "value": 180.28,
+          "units": "Degree true"
+        }
+      }
+    },
+    {
+      "forecast_hour": 28,
+      "valid_utc": "2026-12-26T10:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 6.97,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 87.42,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.62,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 3.49,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 75.89,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.56,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.18,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.17,
+          "units": "m"
+        },
+        "shts_partition_3": {
+          "value": 0.09,
+          "units": "m"
+        },
+        "mpww": {
+          "value": 3.47,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 4.61,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 6.78,
+          "units": "s"
+        },
+        "mpts_partition_3": {
+          "value": 5.96,
+          "units": "s"
+        },
+        "wvdir": {
+          "value": 81.33,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 259.17,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 239.35,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": {
+          "value": 181.11,
+          "units": "Degree true"
+        }
+      }
+    },
+    {
+      "forecast_hour": 29,
+      "valid_utc": "2026-12-26T11:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 7.03,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 93.3,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.64,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 3.62,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 81.0,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.59,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.16,
           "units": "m"
         },
         "shts_partition_2": {
@@ -2478,86 +1949,7 @@
           "units": "m"
         },
         "mpww": {
-          "value": 3.35,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 4.61,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 6.74,
-          "units": "s"
-        },
-        "mpts_partition_3": {
-          "value": 5.97,
-          "units": "s"
-        },
-        "wvdir": {
-          "value": 77.88,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 260.88,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 239.62,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": {
-          "value": 180.34,
-          "units": "Degree true"
-        }
-      }
-    },
-    {
-      "forecast_hour": 40,
-      "valid_utc": "2026-12-26T10:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 7.11,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 88.63,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.63,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 3.54,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 78.59,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.58,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.17,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.15,
-          "units": "m"
-        },
-        "shts_partition_3": {
-          "value": 0.08,
-          "units": "m"
-        },
-        "mpww": {
-          "value": 3.52,
+          "value": 3.6,
           "units": "s"
         },
         "mpts_partition_1": {
@@ -2569,108 +1961,29 @@
           "units": "s"
         },
         "mpts_partition_3": {
-          "value": 5.97,
+          "value": 5.94,
           "units": "s"
         },
         "wvdir": {
-          "value": 83.13,
+          "value": 86.33,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 259.96,
+          "value": 258.28,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 238.86,
+          "value": 240.08,
           "units": "Degree true"
         },
         "swdir_partition_3": {
-          "value": 180.19,
+          "value": 182.14,
           "units": "Degree true"
         }
       }
     },
     {
-      "forecast_hour": 41,
-      "valid_utc": "2026-12-26T11:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 7.22,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 93.72,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.66,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 3.71,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 85.25,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.62,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.16,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.15,
-          "units": "m"
-        },
-        "shts_partition_3": {
-          "value": 0.07,
-          "units": "m"
-        },
-        "mpww": {
-          "value": 3.69,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 4.46,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 6.81,
-          "units": "s"
-        },
-        "mpts_partition_3": {
-          "value": 5.85,
-          "units": "s"
-        },
-        "wvdir": {
-          "value": 88.21,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 258.72,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 239.92,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": {
-          "value": 181.51,
-          "units": "Degree true"
-        }
-      }
-    },
-    {
-      "forecast_hour": 42,
+      "forecast_hour": 30,
       "valid_utc": "2026-12-26T12:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -2679,43 +1992,43 @@
       },
       "fields": {
         "ws": {
-          "value": 6.97,
+          "value": 6.68,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 93.82,
+          "value": 92.33,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.68,
+          "value": 0.65,
           "units": "m"
         },
         "perpw": {
-          "value": 3.83,
+          "value": 3.74,
           "units": "s"
         },
         "dirpw": {
-          "value": 87.95,
+          "value": 85.58,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.64,
+          "value": 0.61,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.14,
+          "value": 0.16,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.14,
+          "value": 0.15,
           "units": "m"
         },
         "shts_partition_3": {
-          "value": 0.07,
+          "value": 0.08,
           "units": "m"
         },
         "mpww": {
-          "value": 3.81,
+          "value": 3.72,
           "units": "s"
         },
         "mpts_partition_1": {
@@ -2723,33 +2036,33 @@
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 4.36,
+          "value": 4.46,
           "units": "s"
         },
         "mpts_partition_3": {
-          "value": 5.88,
+          "value": 5.98,
           "units": "s"
         },
         "wvdir": {
-          "value": 91.76,
+          "value": 89.6,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 239.4,
+          "value": 239.36,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 258.48,
+          "value": 257.47,
           "units": "Degree true"
         },
         "swdir_partition_3": {
-          "value": 182.19,
+          "value": 180.31,
           "units": "Degree true"
         }
       }
     },
     {
-      "forecast_hour": 43,
+      "forecast_hour": 31,
       "valid_utc": "2026-12-26T13:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -2758,43 +2071,43 @@
       },
       "fields": {
         "ws": {
-          "value": 7.08,
+          "value": 6.99,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 94.67,
+          "value": 90.73,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.7,
+          "value": 0.66,
           "units": "m"
         },
         "perpw": {
-          "value": 3.94,
+          "value": 3.82,
           "units": "s"
         },
         "dirpw": {
-          "value": 94.34,
+          "value": 88.26,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.67,
+          "value": 0.63,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.14,
+          "value": 0.15,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.12,
+          "value": 0.13,
           "units": "m"
         },
         "shts_partition_3": {
-          "value": 0.06,
+          "value": 0.07,
           "units": "m"
         },
         "mpww": {
-          "value": 3.93,
+          "value": 3.8,
           "units": "s"
         },
         "mpts_partition_1": {
@@ -2802,33 +2115,33 @@
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 4.17,
+          "value": 4.35,
           "units": "s"
         },
         "mpts_partition_3": {
-          "value": 5.88,
+          "value": 5.92,
           "units": "s"
         },
         "wvdir": {
-          "value": 94.69,
+          "value": 91.93,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 238.74,
+          "value": 239.61,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 261.13,
+          "value": 256.11,
           "units": "Degree true"
         },
         "swdir_partition_3": {
-          "value": 182.42,
+          "value": 181.88,
           "units": "Degree true"
         }
       }
     },
     {
-      "forecast_hour": 44,
+      "forecast_hour": 32,
       "valid_utc": "2026-12-26T14:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -2837,31 +2150,31 @@
       },
       "fields": {
         "ws": {
-          "value": 6.78,
+          "value": 6.75,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 98.35,
+          "value": 100.15,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.7,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 4.02,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 96.43,
-          "units": "Degree true"
-        },
-        "shww": {
           "value": 0.67,
           "units": "m"
         },
+        "perpw": {
+          "value": 3.93,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 95.43,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.64,
+          "units": "m"
+        },
         "shts_partition_1": {
-          "value": 0.14,
+          "value": 0.15,
           "units": "m"
         },
         "shts_partition_2": {
@@ -2869,11 +2182,11 @@
           "units": "m"
         },
         "shts_partition_3": {
-          "value": 0.06,
+          "value": 0.07,
           "units": "m"
         },
         "mpww": {
-          "value": 4.01,
+          "value": 3.91,
           "units": "s"
         },
         "mpts_partition_1": {
@@ -2881,33 +2194,33 @@
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 4.2,
+          "value": 4.23,
           "units": "s"
         },
         "mpts_partition_3": {
-          "value": 6.09,
+          "value": 5.87,
           "units": "s"
         },
         "wvdir": {
-          "value": 98.04,
+          "value": 96.01,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 238.84,
+          "value": 239.57,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 258.43,
+          "value": 257.55,
           "units": "Degree true"
         },
         "swdir_partition_3": {
-          "value": 181.89,
+          "value": 182.69,
           "units": "Degree true"
         }
       }
     },
     {
-      "forecast_hour": 45,
+      "forecast_hour": 33,
       "valid_utc": "2026-12-26T15:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -2916,27 +2229,27 @@
       },
       "fields": {
         "ws": {
-          "value": 7.01,
+          "value": 6.99,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 97.12,
+          "value": 87.76,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.71,
+          "value": 0.69,
           "units": "m"
         },
         "perpw": {
-          "value": 4.09,
+          "value": 3.99,
           "units": "s"
         },
         "dirpw": {
-          "value": 98.29,
+          "value": 97.24,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.69,
+          "value": 0.66,
           "units": "m"
         },
         "shts_partition_1": {
@@ -2944,40 +2257,49 @@
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.09,
+          "value": 0.1,
           "units": "m"
         },
-        "shts_partition_3": null,
+        "shts_partition_3": {
+          "value": 0.06,
+          "units": "m"
+        },
         "mpww": {
-          "value": 4.09,
+          "value": 3.98,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 6.66,
+          "value": 6.68,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 4.04,
+          "value": 4.18,
           "units": "s"
         },
-        "mpts_partition_3": null,
+        "mpts_partition_3": {
+          "value": 5.83,
+          "units": "s"
+        },
         "wvdir": {
-          "value": 100.34,
+          "value": 97.14,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 238.58,
+          "value": 239.28,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 261.26,
+          "value": 256.86,
           "units": "Degree true"
         },
-        "swdir_partition_3": null
+        "swdir_partition_3": {
+          "value": 182.65,
+          "units": "Degree true"
+        }
       }
     },
     {
-      "forecast_hour": 46,
+      "forecast_hour": 34,
       "valid_utc": "2026-12-26T16:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -2986,27 +2308,97 @@
       },
       "fields": {
         "ws": {
-          "value": 6.23,
+          "value": 6.94,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 99.76,
+          "value": 85.96,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.7,
+          "value": 0.69,
           "units": "m"
         },
         "perpw": {
-          "value": 4.19,
+          "value": 4.05,
           "units": "s"
         },
         "dirpw": {
-          "value": 105.42,
+          "value": 98.9,
           "units": "Degree true"
         },
         "shww": {
+          "value": 0.67,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.16,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.06,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 4.04,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 6.6,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 5.81,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 98.07,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 244.64,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 183.03,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 35,
+      "valid_utc": "2026-12-26T17:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 5.95,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 91.81,
+          "units": "Degree true"
+        },
+        "swh": {
           "value": 0.68,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 4.13,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 100.91,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.66,
           "units": "m"
         },
         "shts_partition_1": {
@@ -3016,68 +2408,7 @@
         "shts_partition_2": null,
         "shts_partition_3": null,
         "mpww": {
-          "value": 4.19,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.58,
-          "units": "s"
-        },
-        "mpts_partition_2": null,
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 102.63,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 244.48,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": null,
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 47,
-      "valid_utc": "2026-12-26T17:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 5.97,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 101.03,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.68,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 4.25,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 106.88,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.66,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.15,
-          "units": "m"
-        },
-        "shts_partition_2": null,
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 4.25,
+          "value": 4.13,
           "units": "s"
         },
         "mpts_partition_1": {
@@ -3087,11 +2418,11 @@
         "mpts_partition_2": null,
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 105.11,
+          "value": 100.38,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 243.73,
+          "value": 243.69,
           "units": "Degree true"
         },
         "swdir_partition_2": null,
@@ -3099,7 +2430,7 @@
       }
     },
     {
-      "forecast_hour": 48,
+      "forecast_hour": 36,
       "valid_utc": "2026-12-26T18:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3108,27 +2439,88 @@
       },
       "fields": {
         "ws": {
-          "value": 5.52,
+          "value": 4.94,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 97.54,
+          "value": 94.68,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.65,
+          "value": 0.64,
           "units": "m"
         },
         "perpw": {
-          "value": 4.29,
+          "value": 4.22,
           "units": "s"
         },
         "dirpw": {
-          "value": 108.33,
+          "value": 108.72,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.64,
+          "value": 0.63,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.15,
+          "units": "m"
+        },
+        "shts_partition_2": null,
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 4.21,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 6.46,
+          "units": "s"
+        },
+        "mpts_partition_2": null,
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 103.77,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 243.16,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": null,
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 37,
+      "valid_utc": "2026-12-26T19:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 4.53,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 93.99,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.62,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 4.26,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 110.12,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.61,
           "units": "m"
         },
         "shts_partition_1": {
@@ -3138,21 +2530,21 @@
         "shts_partition_2": null,
         "shts_partition_3": null,
         "mpww": {
-          "value": 4.29,
+          "value": 4.26,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 6.45,
+          "value": 6.41,
           "units": "s"
         },
         "mpts_partition_2": null,
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 106.95,
+          "value": 105.34,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 243.19,
+          "value": 242.55,
           "units": "Degree true"
         },
         "swdir_partition_2": null,
@@ -3160,68 +2552,7 @@
       }
     },
     {
-      "forecast_hour": 49,
-      "valid_utc": "2026-12-26T19:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 4.79,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 93.79,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.63,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 4.32,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 109.84,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.61,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.13,
-          "units": "m"
-        },
-        "shts_partition_2": null,
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 4.32,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 6.4,
-          "units": "s"
-        },
-        "mpts_partition_2": null,
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 108.2,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 242.65,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": null,
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 50,
+      "forecast_hour": 38,
       "valid_utc": "2026-12-26T20:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3230,11 +2561,11 @@
       },
       "fields": {
         "ws": {
-          "value": 4.05,
+          "value": 5.35,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 89.9,
+          "value": 80.29,
           "units": "Degree true"
         },
         "swh": {
@@ -3242,11 +2573,11 @@
           "units": "m"
         },
         "perpw": {
-          "value": 4.34,
+          "value": 4.29,
           "units": "s"
         },
         "dirpw": {
-          "value": 111.47,
+          "value": 111.58,
           "units": "Degree true"
         },
         "shww": {
@@ -3260,21 +2591,21 @@
         "shts_partition_2": null,
         "shts_partition_3": null,
         "mpww": {
-          "value": 4.34,
+          "value": 4.29,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 6.35,
+          "value": 6.37,
           "units": "s"
         },
         "mpts_partition_2": null,
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 110.25,
+          "value": 106.8,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 242.26,
+          "value": 242.45,
           "units": "Degree true"
         },
         "swdir_partition_2": null,
@@ -3282,7 +2613,7 @@
       }
     },
     {
-      "forecast_hour": 51,
+      "forecast_hour": 39,
       "valid_utc": "2026-12-26T21:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3291,59 +2622,59 @@
       },
       "fields": {
         "ws": {
-          "value": 3.43,
+          "value": 5.25,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 93.62,
+          "value": 74.02,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.57,
+          "value": 0.58,
           "units": "m"
         },
         "perpw": {
-          "value": 4.36,
+          "value": 4.32,
           "units": "s"
         },
         "dirpw": {
-          "value": 113.22,
+          "value": 113.1,
           "units": "Degree true"
         },
-        "shww": null,
+        "shww": {
+          "value": 0.57,
+          "units": "m"
+        },
         "shts_partition_1": {
-          "value": 0.55,
+          "value": 0.13,
           "units": "m"
         },
-        "shts_partition_2": {
-          "value": 0.12,
-          "units": "m"
-        },
+        "shts_partition_2": null,
         "shts_partition_3": null,
-        "mpww": null,
+        "mpww": {
+          "value": 4.31,
+          "units": "s"
+        },
         "mpts_partition_1": {
-          "value": 4.35,
+          "value": 6.3,
           "units": "s"
         },
-        "mpts_partition_2": {
-          "value": 6.29,
-          "units": "s"
-        },
+        "mpts_partition_2": null,
         "mpts_partition_3": null,
-        "wvdir": null,
+        "wvdir": {
+          "value": 106.91,
+          "units": "Degree true"
+        },
         "swdir_partition_1": {
-          "value": 112.27,
+          "value": 242.09,
           "units": "Degree true"
         },
-        "swdir_partition_2": {
-          "value": 241.8,
-          "units": "Degree true"
-        },
+        "swdir_partition_2": null,
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 52,
+      "forecast_hour": 40,
       "valid_utc": "2026-12-26T22:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3352,23 +2683,23 @@
       },
       "fields": {
         "ws": {
-          "value": 3.02,
+          "value": 2.2,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 73.62,
+          "value": 78.3,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.54,
+          "value": 0.55,
           "units": "m"
         },
         "perpw": {
-          "value": 4.37,
+          "value": 4.33,
           "units": "s"
         },
         "dirpw": {
-          "value": 115.13,
+          "value": 114.74,
           "units": "Degree true"
         },
         "shww": null,
@@ -3383,28 +2714,28 @@
         "shts_partition_3": null,
         "mpww": null,
         "mpts_partition_1": {
-          "value": 4.37,
+          "value": 4.32,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.21,
+          "value": 6.23,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 114.45,
+          "value": 109.83,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 241.41,
+          "value": 241.78,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 53,
+      "forecast_hour": 41,
       "valid_utc": "2026-12-26T23:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3413,28 +2744,28 @@
       },
       "fields": {
         "ws": {
-          "value": 3.46,
+          "value": 2.8,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 65.16,
+          "value": 73.53,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.51,
+          "value": 0.53,
           "units": "m"
         },
         "perpw": {
-          "value": 4.38,
+          "value": 4.33,
           "units": "s"
         },
         "dirpw": {
-          "value": 117.04,
+          "value": 116.41,
           "units": "Degree true"
         },
         "shww": null,
         "shts_partition_1": {
-          "value": 0.5,
+          "value": 0.51,
           "units": "m"
         },
         "shts_partition_2": {
@@ -3444,28 +2775,28 @@
         "shts_partition_3": null,
         "mpww": null,
         "mpts_partition_1": {
-          "value": 4.37,
+          "value": 4.33,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.1,
+          "value": 6.12,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 115.88,
+          "value": 110.43,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 240.81,
+          "value": 241.18,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 54,
+      "forecast_hour": 42,
       "valid_utc": "2026-12-27T00:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3474,28 +2805,28 @@
       },
       "fields": {
         "ws": {
-          "value": 1.71,
+          "value": 2.79,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 80.1,
+          "value": 68.9,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.49,
+          "value": 0.5,
           "units": "m"
         },
         "perpw": {
-          "value": 4.38,
+          "value": 4.33,
           "units": "s"
         },
         "dirpw": {
-          "value": 118.92,
+          "value": 118.03,
           "units": "Degree true"
         },
         "shww": null,
         "shts_partition_1": {
-          "value": 0.48,
+          "value": 0.49,
           "units": "m"
         },
         "shts_partition_2": {
@@ -3505,28 +2836,28 @@
         "shts_partition_3": null,
         "mpww": null,
         "mpts_partition_1": {
-          "value": 4.37,
+          "value": 4.32,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.05,
+          "value": 6.07,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 117.83,
+          "value": 112.91,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 240.35,
+          "value": 240.67,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 55,
+      "forecast_hour": 43,
       "valid_utc": "2026-12-27T01:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3535,28 +2866,28 @@
       },
       "fields": {
         "ws": {
-          "value": 1.69,
+          "value": 1.96,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 80.77,
+          "value": 98.02,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.46,
+          "value": 0.47,
           "units": "m"
         },
         "perpw": {
-          "value": 4.36,
+          "value": 4.31,
           "units": "s"
         },
         "dirpw": {
-          "value": 120.77,
+          "value": 119.67,
           "units": "Degree true"
         },
         "shww": null,
         "shts_partition_1": {
-          "value": 0.45,
+          "value": 0.46,
           "units": "m"
         },
         "shts_partition_2": {
@@ -3566,28 +2897,28 @@
         "shts_partition_3": null,
         "mpww": null,
         "mpts_partition_1": {
-          "value": 4.35,
+          "value": 4.3,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 6.0,
+          "value": 6.02,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 119.63,
+          "value": 115.14,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 240.28,
+          "value": 240.65,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 56,
+      "forecast_hour": 44,
       "valid_utc": "2026-12-27T02:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3596,28 +2927,28 @@
       },
       "fields": {
         "ws": {
-          "value": 1.17,
+          "value": 1.89,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 264.63,
+          "value": 74.41,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.43,
+          "value": 0.45,
           "units": "m"
         },
         "perpw": {
-          "value": 4.33,
+          "value": 4.27,
           "units": "s"
         },
         "dirpw": {
-          "value": 122.58,
+          "value": 121.28,
           "units": "Degree true"
         },
         "shww": null,
         "shts_partition_1": {
-          "value": 0.42,
+          "value": 0.44,
           "units": "m"
         },
         "shts_partition_2": {
@@ -3627,28 +2958,28 @@
         "shts_partition_3": null,
         "mpww": null,
         "mpts_partition_1": {
-          "value": 4.31,
+          "value": 4.26,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.95,
+          "value": 5.96,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 121.41,
+          "value": 116.86,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 240.18,
+          "value": 240.63,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 57,
+      "forecast_hour": 45,
       "valid_utc": "2026-12-27T03:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3657,28 +2988,28 @@
       },
       "fields": {
         "ws": {
-          "value": 1.79,
+          "value": 0.2,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 305.15,
+          "value": 2.93,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.41,
+          "value": 0.42,
           "units": "m"
         },
         "perpw": {
-          "value": 4.28,
+          "value": 4.23,
           "units": "s"
         },
         "dirpw": {
-          "value": 124.3,
+          "value": 122.79,
           "units": "Degree true"
         },
         "shww": null,
         "shts_partition_1": {
-          "value": 0.4,
+          "value": 0.41,
           "units": "m"
         },
         "shts_partition_2": {
@@ -3688,28 +3019,28 @@
         "shts_partition_3": null,
         "mpww": null,
         "mpts_partition_1": {
-          "value": 4.27,
+          "value": 4.21,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.9,
+          "value": 5.92,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 123.13,
+          "value": 118.33,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 240.1,
+          "value": 240.44,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 58,
+      "forecast_hour": 46,
       "valid_utc": "2026-12-27T04:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3718,11 +3049,72 @@
       },
       "fields": {
         "ws": {
-          "value": 2.13,
+          "value": 2.02,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 353.32,
+          "value": 327.24,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.4,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 4.16,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 124.28,
+          "units": "Degree true"
+        },
+        "shww": null,
+        "shts_partition_1": {
+          "value": 0.39,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.09,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": null,
+        "mpts_partition_1": {
+          "value": 4.15,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 5.86,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": null,
+        "swdir_partition_1": {
+          "value": 119.57,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 240.19,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 47,
+      "valid_utc": "2026-12-27T05:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 2.5,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 330.28,
           "units": "Degree true"
         },
         "swh": {
@@ -3730,11 +3122,11 @@
           "units": "m"
         },
         "perpw": {
-          "value": 4.22,
+          "value": 4.08,
           "units": "s"
         },
         "dirpw": {
-          "value": 126.03,
+          "value": 122.39,
           "units": "Degree true"
         },
         "shww": null,
@@ -3749,98 +3141,28 @@
         "shts_partition_3": null,
         "mpww": null,
         "mpts_partition_1": {
-          "value": 4.21,
+          "value": 4.07,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.84,
+          "value": 5.77,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 124.8,
+          "value": 120.69,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 239.62,
+          "value": 239.89,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 59,
-      "valid_utc": "2026-12-27T05:00:00Z",
-      "ocean_gridpoint": {
-        "lat": 29.5,
-        "lon": -85.0,
-        "distance_km": 17.4
-      },
-      "fields": {
-        "ws": {
-          "value": 4.05,
-          "units": "m s**-1"
-        },
-        "wdir": {
-          "value": 334.68,
-          "units": "Degree true"
-        },
-        "swh": {
-          "value": 0.36,
-          "units": "m"
-        },
-        "perpw": {
-          "value": 4.14,
-          "units": "s"
-        },
-        "dirpw": {
-          "value": 125.64,
-          "units": "Degree true"
-        },
-        "shww": {
-          "value": 0.05,
-          "units": "m"
-        },
-        "shts_partition_1": {
-          "value": 0.35,
-          "units": "m"
-        },
-        "shts_partition_2": {
-          "value": 0.09,
-          "units": "m"
-        },
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 1.09,
-          "units": "s"
-        },
-        "mpts_partition_1": {
-          "value": 4.13,
-          "units": "s"
-        },
-        "mpts_partition_2": {
-          "value": 5.74,
-          "units": "s"
-        },
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 335.83,
-          "units": "Degree true"
-        },
-        "swdir_partition_1": {
-          "value": 126.73,
-          "units": "Degree true"
-        },
-        "swdir_partition_2": {
-          "value": 239.4,
-          "units": "Degree true"
-        },
-        "swdir_partition_3": null
-      }
-    },
-    {
-      "forecast_hour": 60,
+      "forecast_hour": 48,
       "valid_utc": "2026-12-27T06:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3849,31 +3171,28 @@
       },
       "fields": {
         "ws": {
-          "value": 3.86,
+          "value": 2.46,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 351.0,
+          "value": 352.44,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.35,
+          "value": 0.36,
           "units": "m"
         },
         "perpw": {
-          "value": 4.08,
+          "value": 4.02,
           "units": "s"
         },
         "dirpw": {
-          "value": 127.44,
+          "value": 123.89,
           "units": "Degree true"
         },
-        "shww": {
-          "value": 0.1,
-          "units": "m"
-        },
+        "shww": null,
         "shts_partition_1": {
-          "value": 0.32,
+          "value": 0.35,
           "units": "m"
         },
         "shts_partition_2": {
@@ -3881,36 +3200,30 @@
           "units": "m"
         },
         "shts_partition_3": null,
-        "mpww": {
-          "value": 1.44,
-          "units": "s"
-        },
+        "mpww": null,
         "mpts_partition_1": {
-          "value": 4.07,
+          "value": 4.01,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.69,
+          "value": 5.7,
           "units": "s"
         },
         "mpts_partition_3": null,
-        "wvdir": {
-          "value": 350.09,
-          "units": "Degree true"
-        },
+        "wvdir": null,
         "swdir_partition_1": {
-          "value": 128.67,
+          "value": 121.8,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 238.85,
+          "value": 239.66,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 61,
+      "forecast_hour": 49,
       "valid_utc": "2026-12-27T07:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3919,44 +3232,38 @@
       },
       "fields": {
         "ws": {
-          "value": 2.71,
+          "value": 3.25,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 12.67,
+          "value": 22.11,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.33,
+          "value": 0.35,
           "units": "m"
         },
         "perpw": {
-          "value": 4.03,
+          "value": 3.97,
           "units": "s"
         },
         "dirpw": {
-          "value": 129.4,
+          "value": 125.53,
           "units": "Degree true"
         },
-        "shww": {
-          "value": 0.09,
-          "units": "m"
-        },
+        "shww": null,
         "shts_partition_1": {
-          "value": 0.31,
+          "value": 0.34,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.09,
+          "value": 0.08,
           "units": "m"
         },
         "shts_partition_3": null,
-        "mpww": {
-          "value": 1.58,
-          "units": "s"
-        },
+        "mpww": null,
         "mpts_partition_1": {
-          "value": 4.02,
+          "value": 3.95,
           "units": "s"
         },
         "mpts_partition_2": {
@@ -3964,23 +3271,20 @@
           "units": "s"
         },
         "mpts_partition_3": null,
-        "wvdir": {
-          "value": 358.02,
-          "units": "Degree true"
-        },
+        "wvdir": null,
         "swdir_partition_1": {
-          "value": 130.66,
+          "value": 121.96,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 238.63,
+          "value": 239.11,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 62,
+      "forecast_hour": 50,
       "valid_utc": "2026-12-27T08:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -3989,44 +3293,44 @@
       },
       "fields": {
         "ws": {
-          "value": 2.76,
+          "value": 3.83,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 50.69,
+          "value": 4.74,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.31,
+          "value": 0.34,
           "units": "m"
         },
         "perpw": {
-          "value": 3.99,
+          "value": 3.92,
           "units": "s"
         },
         "dirpw": {
-          "value": 131.59,
+          "value": 127.4,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.07,
+          "value": 0.09,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.29,
+          "value": 0.32,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.09,
+          "value": 0.08,
           "units": "m"
         },
         "shts_partition_3": null,
         "mpww": {
-          "value": 1.64,
+          "value": 1.43,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 3.97,
+          "value": 3.9,
           "units": "s"
         },
         "mpts_partition_2": {
@@ -4035,22 +3339,22 @@
         },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 8.12,
+          "value": 15.53,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 132.76,
+          "value": 124.11,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 238.47,
+          "value": 238.64,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 63,
+      "forecast_hour": 51,
       "valid_utc": "2026-12-27T09:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -4059,68 +3363,59 @@
       },
       "fields": {
         "ws": {
-          "value": 2.8,
+          "value": 3.39,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 80.23,
+          "value": 20.03,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.29,
+          "value": 0.33,
           "units": "m"
         },
         "perpw": {
-          "value": 3.95,
+          "value": 3.86,
           "units": "s"
         },
         "dirpw": {
-          "value": 134.06,
+          "value": 126.31,
           "units": "Degree true"
         },
         "shww": null,
         "shts_partition_1": {
-          "value": 0.25,
+          "value": 0.32,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.12,
-          "units": "m"
-        },
-        "shts_partition_3": {
           "value": 0.08,
           "units": "m"
         },
+        "shts_partition_3": null,
         "mpww": null,
         "mpts_partition_1": {
-          "value": 3.93,
+          "value": 3.84,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.07,
-          "units": "s"
-        },
-        "mpts_partition_3": {
           "value": 5.56,
           "units": "s"
         },
+        "mpts_partition_3": null,
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 131.98,
+          "value": 118.01,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 144.67,
+          "value": 238.6,
           "units": "Degree true"
         },
-        "swdir_partition_3": {
-          "value": 238.45,
-          "units": "Degree true"
-        }
+        "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 64,
+      "forecast_hour": 52,
       "valid_utc": "2026-12-27T10:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -4129,68 +3424,59 @@
       },
       "fields": {
         "ws": {
-          "value": 3.02,
+          "value": 3.23,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 118.0,
+          "value": 85.1,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.28,
+          "value": 0.31,
           "units": "m"
         },
         "perpw": {
-          "value": 3.91,
+          "value": 3.79,
           "units": "s"
         },
         "dirpw": {
-          "value": 136.87,
+          "value": 128.19,
           "units": "Degree true"
         },
         "shww": null,
         "shts_partition_1": {
-          "value": 0.23,
+          "value": 0.3,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.13,
-          "units": "m"
-        },
-        "shts_partition_3": {
           "value": 0.08,
           "units": "m"
         },
+        "shts_partition_3": null,
         "mpww": null,
         "mpts_partition_1": {
-          "value": 3.88,
+          "value": 3.77,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 4.74,
+          "value": 5.54,
           "units": "s"
         },
-        "mpts_partition_3": {
-          "value": 5.52,
-          "units": "s"
-        },
+        "mpts_partition_3": null,
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 130.19,
+          "value": 119.93,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 143.94,
+          "value": 238.26,
           "units": "Degree true"
         },
-        "swdir_partition_3": {
-          "value": 238.01,
-          "units": "Degree true"
-        }
+        "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 65,
+      "forecast_hour": 53,
       "valid_utc": "2026-12-27T11:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -4199,77 +3485,68 @@
       },
       "fields": {
         "ws": {
-          "value": 2.96,
+          "value": 3.74,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 131.1,
+          "value": 105.73,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.27,
+          "value": 0.3,
           "units": "m"
         },
         "perpw": {
-          "value": 3.87,
+          "value": 3.73,
           "units": "s"
         },
         "dirpw": {
-          "value": 137.64,
+          "value": 129.94,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.06,
+          "value": 0.26,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.22,
+          "value": 0.13,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.12,
+          "value": 0.07,
           "units": "m"
         },
-        "shts_partition_3": {
-          "value": 0.08,
-          "units": "m"
-        },
+        "shts_partition_3": null,
         "mpww": {
-          "value": 1.18,
+          "value": 3.7,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 3.84,
+          "value": 4.7,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 4.74,
+          "value": 5.49,
           "units": "s"
         },
-        "mpts_partition_3": {
-          "value": 5.47,
-          "units": "s"
-        },
+        "mpts_partition_3": null,
         "wvdir": {
-          "value": 115.99,
+          "value": 113.68,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 134.04,
+          "value": 142.91,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 144.66,
+          "value": 238.09,
           "units": "Degree true"
         },
-        "swdir_partition_3": {
-          "value": 237.83,
-          "units": "Degree true"
-        }
+        "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 66,
+      "forecast_hour": 54,
       "valid_utc": "2026-12-27T12:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -4278,59 +3555,68 @@
       },
       "fields": {
         "ws": {
-          "value": 1.88,
+          "value": 4.4,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 146.49,
+          "value": 112.72,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.26,
+          "value": 0.3,
           "units": "m"
         },
         "perpw": {
-          "value": 3.85,
+          "value": 3.66,
           "units": "s"
         },
         "dirpw": {
-          "value": 140.55,
+          "value": 131.43,
           "units": "Degree true"
         },
-        "shww": null,
+        "shww": {
+          "value": 0.27,
+          "units": "m"
+        },
         "shts_partition_1": {
-          "value": 0.24,
+          "value": 0.13,
           "units": "m"
         },
         "shts_partition_2": {
-          "value": 0.08,
+          "value": 0.07,
           "units": "m"
         },
         "shts_partition_3": null,
-        "mpww": null,
+        "mpww": {
+          "value": 3.63,
+          "units": "s"
+        },
         "mpts_partition_1": {
-          "value": 3.81,
+          "value": 4.69,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.43,
+          "value": 5.44,
           "units": "s"
         },
         "mpts_partition_3": null,
-        "wvdir": null,
+        "wvdir": {
+          "value": 114.38,
+          "units": "Degree true"
+        },
         "swdir_partition_1": {
-          "value": 138.17,
+          "value": 144.38,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 237.78,
+          "value": 237.67,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 67,
+      "forecast_hour": 55,
       "valid_utc": "2026-12-27T13:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -4339,68 +3625,77 @@
       },
       "fields": {
         "ws": {
-          "value": 1.62,
+          "value": 3.48,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 199.71,
+          "value": 129.25,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.24,
+          "value": 0.3,
           "units": "m"
         },
         "perpw": {
-          "value": 3.84,
+          "value": 3.6,
           "units": "s"
         },
         "dirpw": {
-          "value": 143.78,
+          "value": 126.22,
           "units": "Degree true"
         },
-        "shww": null,
-        "shts_partition_1": {
-          "value": 0.21,
+        "shww": {
+          "value": 0.27,
           "units": "m"
         },
-        "shts_partition_2": {
+        "shts_partition_1": {
           "value": 0.09,
           "units": "m"
         },
-        "shts_partition_3": {
-          "value": 0.08,
+        "shts_partition_2": {
+          "value": 0.07,
           "units": "m"
         },
-        "mpww": null,
+        "shts_partition_3": {
+          "value": 0.06,
+          "units": "m"
+        },
+        "mpww": {
+          "value": 3.56,
+          "units": "s"
+        },
         "mpts_partition_1": {
-          "value": 3.8,
+          "value": 5.31,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.3,
+          "value": 5.39,
           "units": "s"
         },
         "mpts_partition_3": {
-          "value": 5.36,
+          "value": 4.6,
           "units": "s"
         },
-        "wvdir": null,
+        "wvdir": {
+          "value": 117.3,
+          "units": "Degree true"
+        },
         "swdir_partition_1": {
-          "value": 138.87,
+          "value": 150.31,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 149.14,
+          "value": 237.48,
           "units": "Degree true"
         },
         "swdir_partition_3": {
-          "value": 237.56,
+          "value": 139.6,
           "units": "Degree true"
         }
       }
     },
     {
-      "forecast_hour": 68,
+      "forecast_hour": 56,
       "valid_utc": "2026-12-27T14:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -4409,28 +3704,28 @@
       },
       "fields": {
         "ws": {
-          "value": 2.32,
+          "value": 1.68,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 203.11,
+          "value": 157.59,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.23,
+          "value": 0.28,
           "units": "m"
         },
         "perpw": {
-          "value": 3.87,
+          "value": 3.55,
           "units": "s"
         },
         "dirpw": {
-          "value": 147.23,
+          "value": 126.32,
           "units": "Degree true"
         },
         "shww": null,
         "shts_partition_1": {
-          "value": 0.2,
+          "value": 0.25,
           "units": "m"
         },
         "shts_partition_2": {
@@ -4438,39 +3733,39 @@
           "units": "m"
         },
         "shts_partition_3": {
-          "value": 0.08,
+          "value": 0.07,
           "units": "m"
         },
         "mpww": null,
         "mpts_partition_1": {
-          "value": 3.81,
+          "value": 3.52,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.43,
+          "value": 5.36,
           "units": "s"
         },
         "mpts_partition_3": {
-          "value": 5.32,
+          "value": 5.34,
           "units": "s"
         },
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 142.0,
+          "value": 118.52,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 150.66,
+          "value": 152.58,
           "units": "Degree true"
         },
         "swdir_partition_3": {
-          "value": 237.34,
+          "value": 237.49,
           "units": "Degree true"
         }
       }
     },
     {
-      "forecast_hour": 69,
+      "forecast_hour": 57,
       "valid_utc": "2026-12-27T15:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -4479,59 +3774,68 @@
       },
       "fields": {
         "ws": {
-          "value": 3.04,
+          "value": 1.86,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 228.98,
+          "value": 196.08,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.22,
+          "value": 0.27,
           "units": "m"
         },
         "perpw": {
-          "value": 4.01,
+          "value": 3.52,
           "units": "s"
         },
         "dirpw": {
-          "value": 154.08,
+          "value": 126.73,
           "units": "Degree true"
         },
         "shww": null,
         "shts_partition_1": {
-          "value": 0.21,
+          "value": 0.2,
           "units": "m"
         },
         "shts_partition_2": {
+          "value": 0.16,
+          "units": "m"
+        },
+        "shts_partition_3": {
           "value": 0.07,
           "units": "m"
         },
-        "shts_partition_3": null,
         "mpww": null,
         "mpts_partition_1": {
-          "value": 3.88,
+          "value": 3.42,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.28,
+          "value": 4.26,
           "units": "s"
         },
-        "mpts_partition_3": null,
+        "mpts_partition_3": {
+          "value": 5.3,
+          "units": "s"
+        },
         "wvdir": null,
         "swdir_partition_1": {
-          "value": 145.21,
+          "value": 102.16,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 237.15,
+          "value": 158.75,
           "units": "Degree true"
         },
-        "swdir_partition_3": null
+        "swdir_partition_3": {
+          "value": 236.97,
+          "units": "Degree true"
+        }
       }
     },
     {
-      "forecast_hour": 70,
+      "forecast_hour": 58,
       "valid_utc": "2026-12-27T16:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -4540,68 +3844,68 @@
       },
       "fields": {
         "ws": {
-          "value": 3.81,
+          "value": 3.6,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 215.49,
+          "value": 194.31,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.23,
+          "value": 0.26,
           "units": "m"
         },
         "perpw": {
-          "value": 4.12,
+          "value": 3.51,
           "units": "s"
         },
         "dirpw": {
-          "value": 157.04,
+          "value": 127.84,
           "units": "Degree true"
         },
-        "shww": {
-          "value": 0.1,
-          "units": "m"
-        },
+        "shww": null,
         "shts_partition_1": {
-          "value": 0.19,
+          "value": 0.18,
           "units": "m"
         },
         "shts_partition_2": {
+          "value": 0.17,
+          "units": "m"
+        },
+        "shts_partition_3": {
           "value": 0.07,
           "units": "m"
         },
-        "shts_partition_3": null,
-        "mpww": {
-          "value": 1.4,
-          "units": "s"
-        },
+        "mpww": null,
         "mpts_partition_1": {
-          "value": 3.98,
+          "value": 3.34,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.25,
+          "value": 4.33,
           "units": "s"
         },
-        "mpts_partition_3": null,
-        "wvdir": {
-          "value": 208.31,
-          "units": "Degree true"
+        "mpts_partition_3": {
+          "value": 5.27,
+          "units": "s"
         },
+        "wvdir": null,
         "swdir_partition_1": {
-          "value": 147.0,
+          "value": 97.17,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 236.97,
+          "value": 159.85,
           "units": "Degree true"
         },
-        "swdir_partition_3": null
+        "swdir_partition_3": {
+          "value": 236.95,
+          "units": "Degree true"
+        }
       }
     },
     {
-      "forecast_hour": 71,
+      "forecast_hour": 59,
       "valid_utc": "2026-12-27T17:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
@@ -4610,31 +3914,31 @@
       },
       "fields": {
         "ws": {
-          "value": 4.35,
+          "value": 4.77,
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 226.3,
+          "value": 202.91,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.25,
+          "value": 0.28,
           "units": "m"
         },
         "perpw": {
-          "value": 4.16,
+          "value": 3.51,
           "units": "s"
         },
         "dirpw": {
-          "value": 160.79,
+          "value": 129.98,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.15,
+          "value": 0.21,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.18,
+          "value": 0.16,
           "units": "m"
         },
         "shts_partition_2": {
@@ -4643,36 +3947,255 @@
         },
         "shts_partition_3": null,
         "mpww": {
-          "value": 1.78,
+          "value": 4.25,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 4.03,
+          "value": 3.31,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.21,
+          "value": 5.24,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 212.56,
+          "value": 171.61,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 147.39,
+          "value": 95.48,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 236.57,
+          "value": 236.73,
           "units": "Degree true"
         },
         "swdir_partition_3": null
       }
     },
     {
-      "forecast_hour": 72,
+      "forecast_hour": 60,
       "valid_utc": "2026-12-27T18:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 5.74,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 225.61,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.32,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 2.09,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 193.96,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.24,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.14,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.14,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 2.07,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 4.21,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 3.16,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 203.76,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 157.35,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 94.36,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 61,
+      "valid_utc": "2026-12-27T19:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 6.46,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 262.89,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.36,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 2.38,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 213.49,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.31,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.14,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.12,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 2.36,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 4.22,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 3.18,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 224.28,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 154.99,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 92.56,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 62,
+      "valid_utc": "2026-12-27T20:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 7.42,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 299.76,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.45,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 2.75,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 241.76,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.41,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.13,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.1,
+          "units": "m"
+        },
+        "shts_partition_3": {
+          "value": 0.06,
+          "units": "m"
+        },
+        "mpww": {
+          "value": 2.72,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 4.2,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 3.09,
+          "units": "s"
+        },
+        "mpts_partition_3": {
+          "value": 5.06,
+          "units": "s"
+        },
+        "wvdir": {
+          "value": 255.21,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 155.11,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 93.75,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": {
+          "value": 234.85,
+          "units": "Degree true"
+        }
+      }
+    },
+    {
+      "forecast_hour": 63,
+      "valid_utc": "2026-12-27T21:00:00Z",
       "ocean_gridpoint": {
         "lat": 29.5,
         "lon": -85.0,
@@ -4684,27 +4207,97 @@
           "units": "m s**-1"
         },
         "wdir": {
-          "value": 299.38,
+          "value": 303.79,
           "units": "Degree true"
         },
         "swh": {
-          "value": 0.34,
+          "value": 0.51,
           "units": "m"
         },
         "perpw": {
-          "value": 2.33,
+          "value": 3.14,
           "units": "s"
         },
         "dirpw": {
-          "value": 256.68,
+          "value": 250.88,
           "units": "Degree true"
         },
         "shww": {
-          "value": 0.28,
+          "value": 0.49,
           "units": "m"
         },
         "shts_partition_1": {
-          "value": 0.17,
+          "value": 0.11,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.09,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 3.14,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 4.38,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 3.04,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 265.42,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 151.3,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 94.38,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 64,
+      "valid_utc": "2026-12-27T22:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 7.97,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 305.45,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.64,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 3.51,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 265.65,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.62,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.11,
           "units": "m"
         },
         "shts_partition_2": {
@@ -4713,28 +4306,570 @@
         },
         "shts_partition_3": null,
         "mpww": {
-          "value": 2.3,
+          "value": 3.51,
           "units": "s"
         },
         "mpts_partition_1": {
-          "value": 4.05,
+          "value": 4.55,
           "units": "s"
         },
         "mpts_partition_2": {
-          "value": 5.18,
+          "value": 2.99,
           "units": "s"
         },
         "mpts_partition_3": null,
         "wvdir": {
-          "value": 264.02,
+          "value": 275.78,
           "units": "Degree true"
         },
         "swdir_partition_1": {
-          "value": 149.59,
+          "value": 148.68,
           "units": "Degree true"
         },
         "swdir_partition_2": {
-          "value": 235.92,
+          "value": 91.68,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 65,
+      "valid_utc": "2026-12-27T23:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 7.81,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 306.49,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.72,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 3.91,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 269.14,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.71,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.12,
+          "units": "m"
+        },
+        "shts_partition_2": null,
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 3.9,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 4.32,
+          "units": "s"
+        },
+        "mpts_partition_2": null,
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 280.16,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 142.89,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": null,
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 66,
+      "valid_utc": "2026-12-28T00:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 7.55,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 331.61,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.74,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 4.28,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 269.57,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.73,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.11,
+          "units": "m"
+        },
+        "shts_partition_2": null,
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 4.28,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 4.44,
+          "units": "s"
+        },
+        "mpts_partition_2": null,
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 283.32,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 152.29,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": null,
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 67,
+      "valid_utc": "2026-12-28T01:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 8.89,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 2.26,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.77,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 4.66,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 268.47,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.44,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.62,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.12,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 2.84,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 4.66,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 4.54,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 344.95,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 268.25,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 152.95,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 68,
+      "valid_utc": "2026-12-28T02:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 9.71,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 355.05,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.83,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 4.88,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 267.12,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.57,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.6,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.12,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 3.14,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 4.89,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 4.56,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 346.38,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 267.91,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 154.39,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 69,
+      "valid_utc": "2026-12-28T03:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 9.76,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 2.58,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.86,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 5.0,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 267.41,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.63,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.58,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.12,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 3.34,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 5.01,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 4.59,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 354.26,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 268.37,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 156.36,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 70,
+      "valid_utc": "2026-12-28T04:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 8.88,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 5.87,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.85,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 5.13,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 265.54,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.63,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.56,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.12,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 3.44,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 5.14,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 4.64,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 2.7,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 269.55,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 155.97,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 71,
+      "valid_utc": "2026-12-28T05:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 8.36,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 6.93,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.83,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 5.2,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 266.27,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.62,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.54,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.13,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 3.48,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 5.22,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 4.71,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 8.27,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 269.42,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 155.07,
+          "units": "Degree true"
+        },
+        "swdir_partition_3": null
+      }
+    },
+    {
+      "forecast_hour": 72,
+      "valid_utc": "2026-12-28T06:00:00Z",
+      "ocean_gridpoint": {
+        "lat": 29.5,
+        "lon": -85.0,
+        "distance_km": 17.4
+      },
+      "fields": {
+        "ws": {
+          "value": 7.79,
+          "units": "m s**-1"
+        },
+        "wdir": {
+          "value": 8.2,
+          "units": "Degree true"
+        },
+        "swh": {
+          "value": 0.79,
+          "units": "m"
+        },
+        "perpw": {
+          "value": 5.24,
+          "units": "s"
+        },
+        "dirpw": {
+          "value": 266.55,
+          "units": "Degree true"
+        },
+        "shww": {
+          "value": 0.59,
+          "units": "m"
+        },
+        "shts_partition_1": {
+          "value": 0.51,
+          "units": "m"
+        },
+        "shts_partition_2": {
+          "value": 0.12,
+          "units": "m"
+        },
+        "shts_partition_3": null,
+        "mpww": {
+          "value": 3.48,
+          "units": "s"
+        },
+        "mpts_partition_1": {
+          "value": 5.26,
+          "units": "s"
+        },
+        "mpts_partition_2": {
+          "value": 4.8,
+          "units": "s"
+        },
+        "mpts_partition_3": null,
+        "wvdir": {
+          "value": 12.67,
+          "units": "Degree true"
+        },
+        "swdir_partition_1": {
+          "value": 270.27,
+          "units": "Degree true"
+        },
+        "swdir_partition_2": {
+          "value": 154.73,
           "units": "Degree true"
         },
         "swdir_partition_3": null
